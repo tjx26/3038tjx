@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>038tjx</title>
+    <style>
+         *{
+           list-style: none;
+           text-decoration: none;
+           color: black;
+           margin: 0;
+           padding: 0;
+        }
+        .yijiliebiao{
+            flex-direction: column;
+            width: 100px;
+            list-style: none;
+        }
+        .yijiliebiao>li{
+            position: relative;
+            padding: 15px;
+            background-color: #f8f8f8;
+        }
+        .erjihezi{
+            position: absolute;
+            top: 0;
+            left: 100%;
+            width: 120px;
+            height: auto;
+            background-color: #e4e2e2;
+            display: none;
+        }
+        .yijiliebiao>li:hover>.erjihezi{
+            display: block;
+        }
+        .erjiliebiao{
+            padding: 0;
+            list-style: none;
+        }
+        .erjiliebiao>li{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 12px 0;
+            margin: 0;
+        }
+        .erjiliebiao>li:hover{
+            background-color: #ddd;
+        }
+    </style>
+</head>
+<body>
+    <ul class="yijiliebiao">
+        <li>
+         商品分类
+         <div class="erjihezi">
+            <ul class="erjiliebiao">
+                <li>电子产品<li>
+                <li>服装鞋帽<li>
+                <li>家居百货<li>
+            </ul>
+        </div>
+    </li>
+    <li>
+       会员服务
+        <div class="erjihezi">
+            <ul class="erjiliebiao">
+                <li>会员等级<li>
+                <li>积分规则<li>
+                <li>专属权益<li>
+            </ul>
+        </div>
+    </li>
+    <li>
+        帮助中心
+        <div class="erjihezi">
+       <ul class="erjiliebiao">
+                <li>购物指南<li>
+                <li>支付方式<li>
+                <li>售后流程<li>
+            </ul>
+        </div>
+    </li>   
+</ul>
+</body>
+</html>
